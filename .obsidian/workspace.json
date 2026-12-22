@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9195db34419ec7c2",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "database-table-creation-data.md",
-                "bFile": "database-table-creation-data.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: database-table-creation-data"
-            }
-          },
-          {
             "id": "c9baf70f07b7fbdb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "database-table-creation-data.md",
+                "file": "项目新规划（草案）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "database-table-creation-data"
+              "title": "项目新规划（草案）"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -56,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -181,10 +168,12 @@
       }
     ],
     "direction": "horizontal",
-    "width": 597.5
+    "width": 597.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -194,8 +183,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c9baf70f07b7fbdb",
+  "active": "912384be5b1a6e37",
   "lastOpenFiles": [
+    "项目新规划（草案）.md",
     "database-table-creation-data.md",
     "database-table-creation.md",
     "database-table-creation-grok.md",
